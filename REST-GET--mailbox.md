@@ -4,7 +4,7 @@
 
 ### Params
 
-* `name` - Name of the mailbox to list the contents of
+* `name` - name of the mailbox to list the contents of
 
 ### Output
 
