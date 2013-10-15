@@ -2,6 +2,8 @@
 
 `GET /mailbox/{name}`
 
+Example: `curl -i -H "Accept: application/json" http://localhost:9000/mailbox/swaks`
+
 ### Params
 
 * name: Name of the mailbox to list the contents of
