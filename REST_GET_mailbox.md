@@ -1,5 +1,3 @@
-# Inbucket REST API
-
 ## GET /mailbox/{name}
 
 ### Params
