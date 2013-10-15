@@ -1,4 +1,6 @@
-## GET /mailbox/{name}
+### URI
+
+`GET /mailbox/{name}`
 
 ### Params
 
