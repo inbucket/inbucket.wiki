@@ -1,3 +1,5 @@
+List contents of mailbox.
+
 ### URI
 
 `GET /mailbox/{name}`
