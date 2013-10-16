@@ -1,3 +1,5 @@
+[Back to REST API](https://github.com/jhillyerd/inbucket/wiki/REST-API)
+
 Retrieve message source
 
 ### URI
