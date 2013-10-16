@@ -1,3 +1,7 @@
+[Back to REST API](https://github.com/jhillyerd/inbucket/wiki/REST-API)
+
+Delete specific message in mailbox.
+
 ### URI
 
 `DELETE /mailbox/{name}/{id}`
