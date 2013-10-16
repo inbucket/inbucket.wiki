@@ -4,7 +4,7 @@
 
 ### Params
 
-* `name` - name of the mailbox to list the contents of
+* `name` - name of the mailbox the message belongs to
 * `id` - identifier of the message to retrieve
 
 ### Output
