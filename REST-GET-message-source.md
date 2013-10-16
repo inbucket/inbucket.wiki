@@ -1,3 +1,5 @@
+Get message source
+
 ### URI
 
 `GET /mailbox/{name}/{id}/source`
