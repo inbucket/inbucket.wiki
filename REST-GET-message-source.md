@@ -1,4 +1,4 @@
-Get message source
+Retrieve message source
 
 ### URI
 
