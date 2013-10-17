@@ -19,7 +19,7 @@ The Inbucket version of the message headers, plus the Text and HTML portions of 
 
 Request: `curl -i -H "Accept: application/json" http://localhost:9000/mailbox/swaks/20131015T161202-0000`
 
-Response:
+Response: (JSON reformatted for readability)
 
     {
        "Body":{
