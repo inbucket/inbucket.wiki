@@ -14,8 +14,8 @@ Retrieve message body
 ### Output
 
 * The Inbucket version of the message headers (same as returned by [GET /mailbox/{name}](https://github.com/jhillyerd/inbucket/wiki/REST-GET-mailbox))
-* The decoded Text and HTML portions of the MIME body of the email
 * The parsed SMTP headers (not converted to UTF-8)
+* The decoded Text and HTML portions of the MIME body of the email
 
 ### Example
 
