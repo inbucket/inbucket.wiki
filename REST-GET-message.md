@@ -38,7 +38,8 @@ Response: (JSON reformatted for readability)
         "Size": 705,
         "Body": {
             "Text": "This is a test mailing.\r\n\r\nThis should be clickable: http://google.com/\r\n",
-            "Html": "<html>\n<body>\n<p>This is a test mailing <b>in HTML</b></p>\n\n<p>This should be clickable: [...]"                                                      },
+            "Html": "<html>\n<body>\n<p>This is a test mailing <b>in HTML</b></p>\n\n<p>This should be clickable: [...]"
+        },
         "Header": {
             "Content-Type": [
                 "multipart/alternative; boundary=\"----=_MIME_BOUNDARY_000_62717\""
