@@ -10,7 +10,9 @@ Inbucket is not (yet) part of Homebrew, so some extra steps are required to inst
 
 ## Running
 
-Please follow the steps printed in the Homebrew Caveats output, under *To have launchd start inbucket at startup*, then:
+Follow the steps printed in the Homebrew Caveat output, under *To have launchd start inbucket at startup*
+
+Next:
 
     cat /usr/local/var/log/inbucket.log
 
