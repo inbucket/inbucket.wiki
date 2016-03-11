@@ -2,7 +2,7 @@
 
 Inbucket is not (yet) part of Homebrew, so some extra steps are required to install the formula first.  Note that the launch at startup commands provided by Homebrew are for running as the root user, which is not necessary.
 
-## Installation
+## Starting
 
     curl -L -o inbucket.rb https://raw.githubusercontent.com/jhillyerd/inbucket/feature/brew/etc/homebrew/inbucket.rb
     mv inbucket.rb /usr/local/Library/Formula/
