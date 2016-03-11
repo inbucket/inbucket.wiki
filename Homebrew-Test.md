@@ -40,14 +40,13 @@ Check that "friend" received your message: <http://localhost:9000/mailbox?name=f
 
 ## Shutdown
 
-    sudo launchctl unload /Library/LaunchDaemons/homebrew.mxcl.inbucket.plist
+    launchctl unload ~/Library/LaunchAgents/homebrew.mxcl.inbucket.plist
 
 ## Removal
 
-    sudo rm /Library/LaunchDaemons/homebrew.mxcl.inbucket.plist
+    rm ~/Library/LaunchAgents/homebrew.mxcl.inbucket.plist
     brew uninstall inbucket
-    rm /usr/local/etc/inbucket.conf
-    sudo rm /usr/local/var/log/inbucket.log
-    sudo rm -rf /usr/local/var/inbucket
+    rm /usr/local/etc/inbucket.conf /usr/local/var/log/inbucket.log
+    rm -rf /usr/local/var/inbucket
     rm /usr/local/Library/Formula/inbucket.rb
     
