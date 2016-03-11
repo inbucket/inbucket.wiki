@@ -32,7 +32,7 @@ Run `telnet localhost 2500` and paste the following into your terminal:
     .
     QUIT
 
-(you may need to press enter to transmit the final QUIT)
+(you may need to press return to transmit the final QUIT)
 
 Check that "friend" received your message: <http://localhost:9000/mailbox?name=friend>
 
