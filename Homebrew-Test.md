@@ -4,7 +4,7 @@ Inbucket is not (yet) part of Homebrew, so some extra steps are required to inst
 
 ## Installing
 
-    curl -L -o inbucket.rb https://raw.githubusercontent.com/jhillyerd/inbucket/feature/brew/etc/homebrew/inbucket.rb
+    curl -L -o inbucket.rb https://raw.githubusercontent.com/jhillyerd/inbucket/develop/etc/homebrew/inbucket.rb
     mv inbucket.rb /usr/local/Library/Formula/
     brew install --HEAD inbucket
     mkdir -p ~/Library/LaunchAgents
