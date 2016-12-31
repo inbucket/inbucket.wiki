@@ -65,8 +65,8 @@ Response: (JSON reformatted for readability)
             {
                 "filename": "favicon.png",
                 "content-type": "image/png",
-                "download-link": "http://localhost:9000/mailbox/dattach/swaks/20161231T045513-0004/0/favicon.png",
-                "view-link": "http://localhost:9000/mailbox/vattach/swaks/20161231T045513-0004/0/favicon.png",
+                "download-link": "http://localhost:9000/mailbox/dattach/swaks/20131016T164638-0001/0/favicon.png",
+                "view-link": "http://localhost:9000/mailbox/vattach/swaks/20131016T164638-0001/0/favicon.png",
                 "md5": "a72a7565b6b6587ac15fc35746307d0e"
             }
         ]
