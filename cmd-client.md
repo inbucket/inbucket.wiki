@@ -1,6 +1,6 @@
 ## Installation
 
-Execute: <kbd>go get github.com/jhillyerd/inbucket/cmd/client</kbd>
+Execute: <kbd>go get github.com/inbucket/inbucket/cmd/client</kbd>
 
 ## Usage
 ```
