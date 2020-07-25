@@ -70,7 +70,7 @@ After you make changes to the backend, kill the inbucket process and repeat the 
 
 # Frontend development
 
-Frontend development still requires a running backend, so follow the _Terminal 1_ steps in the Backend section before proceeding.
+Frontend development still requires a running backend, so follow the _Terminal 1_ steps in the backend section before proceeding.
 
 ## Terminal 3
 
