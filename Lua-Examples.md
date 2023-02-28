@@ -25,6 +25,15 @@ function inbucket.before.mail_accepted(from_localpart, from_domain)
   return true
 end
 ```
+## Event trigger: after message deleted
+
+Prints some info when a message is deleted:
+
+```lua
+function inbucket.after.message_deleted(msg)
+  print(string.format("\n### deleted ID %s (subj %q) from mailbox %s", msg.id, msg.subject, msg.mailbox))
+end
+```
 
 ## Event trigger: after message stored
 
