@@ -10,6 +10,7 @@ Retrieve message body
 
 * `name` - name of the mailbox the message belongs to
 * `id` - identifier of the message to retrieve
+  * Using an `id` of `latest` will retrieve the most recent message in the mailbox
 
 ### Output
 
